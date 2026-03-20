@@ -3,9 +3,9 @@ const mongoose = require('mongoose');
 const dbConnection = () => {
   try {
    
-    mongoose.connect(process.env.MONGODB_CNN);
+    mongoose.connect(process.env.MONGODB_URI);
 
-    console.log('Datos en Linea'); e
+    console.log('Datos en Linea');
   } catch (error) {
     console.log(error); 
 
